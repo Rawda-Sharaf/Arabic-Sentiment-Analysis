@@ -1,0 +1,9 @@
+kagglehub
+pandas
+numpy
+nltk
+scikit-learn
+tensorflow
+matplotlib
+seaborn
+tqdm
